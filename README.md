@@ -35,17 +35,13 @@
   <img src="assets/stats.svg" alt="GitHub metrics — contributions, commits, PRs, repos, top languages" width="900" />
 </div>
 
-<div align="center">
-  <sub>regenerated weekly from the GitHub API by <a href="scripts/build_stats.py"><code>scripts/build_stats.py</code></a> — no third-party card service, so it can't rate-limit itself into a broken image</sub>
-</div>
-
 <img src="assets/divider.svg" width="900" />
 
 ### `$ ls ~/projects`
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| 🎙️ **Orange Max it** <sub>Orange Maroc · private</sub> | Darija/French voice assistant in the Max it super-app — the LLM proposes, the backend authorizes | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
+| 🎙️ **Max Voice Assistant** <sub>private</sub> | Multilingual voice assistant that turns speech into real actions directly inside a mobile app, with the LLM proposing and the backend authorizing | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
 | 🛡️ **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: signed rotating QR, face biometrics, geofencing — 7 microservices on AKS | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
 | 🗂️ **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)** | Internal portal for Entraide Nationale: procurement, fleet, support | `Spring Boot` `React` `MySQL` `Docker` |
 | 🏠 **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)** | Bare-metal Ubuntu server, ~10 services behind TLS + Tailscale, run by an LLM agent | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale` |
