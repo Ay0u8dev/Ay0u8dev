@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="26" viewBox="0 0 900 26" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="900" y2="13">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#14B8A6" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="13" x2="900" y2="13" stroke="url(#fade)" stroke-width="1"/>
+  <path d="M450 7l6 6-6 6-6-6z" fill="#22D3EE" fill-opacity="0.9"/>
+  <circle cx="430" cy="13" r="1.6" fill="#14B8A6" fill-opacity="0.6"/>
+  <circle cx="470" cy="13" r="1.6" fill="#14B8A6" fill-opacity="0.6"/>
+</svg>
