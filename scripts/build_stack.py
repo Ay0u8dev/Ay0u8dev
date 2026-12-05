@@ -74,7 +74,7 @@ W = 900
 H = 44 + MARGIN_TOP - 44 + 3 * TILE_H + 18
 
 # a few marks are drawn small inside their 24x24 canvas; nudge them optically
-SCALE = {"mysql": 1.32, "tailscale": 1.18}
+SCALE = {"mysql": 1.45, "tailscale": 1.18}
 
 
 def get(url: str) -> str:

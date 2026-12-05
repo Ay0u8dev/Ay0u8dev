@@ -28,8 +28,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#0F766E&color_dots=#EBEDF0,#C6E9E4,#7DD3C7,#2DD4BF,#0F766E
+            dist/snake-dark.svg?color_snake=#14B8A6&color_dots=#161B22,#0F3D3A,#115E59,#0D9488,#2DD4BF
 
       - name: Copy into assets/
         run: |
