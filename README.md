@@ -15,9 +15,11 @@ I take systems apart, figure out why they break, and automate the parts that sho
 
 <img src="assets/divider.svg" width="900" />
 
-<div align="center">
-  <img src="assets/about.svg" alt="about ayoub — infra, devops/aiops, applied AI, software, awards" width="900" />
-</div>
+### `$ cat ~/.about`
+
+Engineering student at ENIAD Berkane. I learn by building: a bare-metal homelab, a Kubernetes cluster, and too many side projects. I like systems that explain their failures, agents that can't act without authorization, and code with boring boundaries.
+
+<sub><b>awards</b> — OCI Foundations 2025 · ENIAD Pitch 1st · Codex Hackathon 3rd · Secora CTF 3rd</sub>
 
 <img src="assets/divider.svg" width="900" />
 
