@@ -15,28 +15,8 @@ I take systems apart, figure out why they break, and automate the parts that sho
 
 <img src="assets/divider.svg" width="900" />
 
-```console
-ayoub@eniad:~$ cat /etc/motd
-> engineering student @ ENIAD Berkane (2024 → 2027)
-> playground: a homelab, a Kubernetes cluster, and too many side projects
-> rule: read the source before trusting the tutorial
-```
-
-| field | value |
-| :--- | :--- |
-| 🏗️ **Infra** | I run a bare-metal server because renting one teaches you less. |
-| ☸️ **DevOps / AIOps** | Pipelines, GitOps, and dashboards that answer "why did it break?" |
-| 🧠 **Applied AI** | Agents that call real tools — with guardrails, not vibes. |
-| 🧩 **Software** | Boring boundaries, typed contracts, tests where they pay off. |
-| 🔍 **Learning** | Whatever the last outage or paper pointed at. |
-
 <div align="center">
-
-![Oracle Cloud](https://img.shields.io/badge/OCI_Certified_Foundations-2025-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Pitch](https://img.shields.io/badge/ENIAD_Pitch_Challenge-1st_place-14B8A6?style=flat-square)
-![Codex](https://img.shields.io/badge/OpenAI_Codex_Hackathon-3rd_place-10A37F?style=flat-square&logo=openai&logoColor=white)
-![CTF](https://img.shields.io/badge/Secora_CTF-3rd_place-6E56CF?style=flat-square)
-
+  <img src="assets/about.svg" alt="about ayoub — motd, interests, awards" width="900" />
 </div>
 
 <img src="assets/divider.svg" width="900" />

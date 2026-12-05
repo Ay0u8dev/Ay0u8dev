@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" role="img" aria-labelledby="ttl">
+  <title id="ttl">about ayoub — motd, interests, awards</title>
+
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0.10" cy="0.04" r="0.85">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0B0F14" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.30"/>
+    </pattern>
+
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .p    { fill: #14B8A6; }
+      .cmd  { fill: #E2E8F0; }
+      .out  { fill: #94A3B8; }
+      .key  { fill: #14B8A6; letter-spacing: 1.4; }
+      .dim  { fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="900" height="362" rx="14" fill="#0B0F14"/>
+  <rect width="900" height="362" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="362" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="361" rx="13.5" fill="none" stroke="url(#edge)" stroke-opacity="0.40"/>
+
+  <!-- header -->
+  <text x="24" y="30" font-size="11.5" letter-spacing="1.6" fill="#64748B">~/about</text>
+  <circle cx="104" cy="26" r="3.5" fill="#14B8A6"/>
+  <text x="116" y="30" font-size="11.5" fill="#14B8A6">berkane, ma</text>
+  <text x="876" y="30" text-anchor="end" font-size="11" fill="#64748B">ENIAD · 2024 → 2027</text>
+  <line x1="24" y1="44" x2="876" y2="44" stroke="#1F2937"/>
+
+  <!-- motd -->
+  <text x="24" y="68" font-size="11.5">
+    <tspan class="p">$</tspan><tspan class="cmd"> cat /etc/motd</tspan>
+  </text>
+  <text x="24" y="92" font-size="11.5"><tspan class="dim">&gt;</tspan><tspan class="out"> engineering student @ ENIAD Berkane (2024 → 2027)</tspan></text>
+  <text x="24" y="110" font-size="11.5"><tspan class="dim">&gt;</tspan><tspan class="out"> playground: a homelab, a Kubernetes cluster, and too many side projects</tspan></text>
+  <text x="24" y="128" font-size="11.5"><tspan class="dim">&gt;</tspan><tspan class="out"> rule: read the source before trusting the tutorial</tspan></text>
+
+  <line x1="24" y1="148" x2="876" y2="148" stroke="#1B2431"/>
+
+  <!-- interests -->
+  <text x="24" y="172" font-size="11.5">
+    <tspan class="p">$</tspan><tspan class="cmd"> cat ~/.interests</tspan>
+  </text>
+
+  <text x="34" y="198" class="key" font-size="9.5">INFRA</text>
+  <text x="150" y="198" class="out" font-size="11.5">I run a bare-metal server because renting one teaches you less.</text>
+
+  <text x="34" y="222" class="key" font-size="9.5">DEVOPS / AIOPS</text>
+  <text x="150" y="222" class="out" font-size="11.5">Pipelines, GitOps, and dashboards that answer "why did it break?"</text>
+
+  <text x="34" y="246" class="key" font-size="9.5">APPLIED AI</text>
+  <text x="150" y="246" class="out" font-size="11.5">Agents that call real tools — with guardrails, not vibes.</text>
+
+  <text x="34" y="270" class="key" font-size="9.5">SOFTWARE</text>
+  <text x="150" y="270" class="out" font-size="11.5">Boring boundaries, typed contracts, tests where they pay off.</text>
+
+  <text x="34" y="294" class="key" font-size="9.5">LEARNING</text>
+  <text x="150" y="294" class="out" font-size="11.5">Whatever the last outage or paper pointed at.</text>
+
+  <line x1="24" y1="306" x2="876" y2="306" stroke="#1B2431"/>
+
+  <!-- awards -->
+  <text x="24" y="326" font-size="11.5">
+    <tspan class="p">$</tspan><tspan class="cmd"> cat ~/awards</tspan>
+  </text>
+  <text x="24" y="346" font-size="11">
+    <tspan class="out">OCI Foundations 2025</tspan><tspan class="dim"> · </tspan>
+    <tspan class="out">ENIAD Pitch </tspan><tspan fill="#F59E0B">1st</tspan><tspan class="dim"> · </tspan>
+    <tspan class="out">Codex Hackathon </tspan><tspan fill="#F59E0B">3rd</tspan><tspan class="dim"> · </tspan>
+    <tspan class="out">Secora CTF </tspan><tspan fill="#F59E0B">3rd</tspan>
+  </text>
+</svg>
