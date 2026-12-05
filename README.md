@@ -39,13 +39,13 @@
 
 ### `$ ls ~/projects`
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| 🎙️ **Max the Voice Assistant** <sub>private</sub> | Multilingual voice assistant that turns speech into real actions directly inside a telecom mobile app, with a contract-first architecture | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
-| 🛡️ **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: signed rotating QR, face biometrics, geofencing — 7 microservices on AKS | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
-| 🗂️ **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)** | Internal portal for Entraide Nationale: procurement, fleet, support | `Spring Boot` `React` `MySQL` `Docker` |
-| 🏠 **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)** | Bare-metal Ubuntu server, ~10 services behind TLS + Tailscale, run by an LLM agent | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale` |
-| 🛒 **[ecommerce-backend](https://github.com/Ay0u8dev/ecommerce-backend)** | 4 Spring Boot services + gateway, Eureka, Kafka events, Redis rate limiting | `Spring Cloud` `Kafka` `PostgreSQL` `Prometheus` |
+| Project                                                                       | What it does                                                                                                                              | Stack                                                         |
+| :---------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------ |
+| 🎙️ **Max the Voice Assistant** (private repo)                                 | Multilingual voice assistant that turns speech into real actions directly inside a telecom mobile app, with a contract-first architecture | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper`       |
+| 🛡️ **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: signed rotating QR, face biometrics, geofencing — 7 microservices on AKS                                           | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
+| 🗂️ **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)**   | Internal portal for Entraide Nationale: procurement, fleet, support                                                                       | `Spring Boot` `React` `MySQL` `Docker`                        |
+| 🏠 **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)**                       | Bare-metal Ubuntu server, ~10 services behind TLS + Tailscale, run by an LLM agent                                                        | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale`                   |
+| 🛒 **[ecommerce-backend](https://github.com/Ay0u8dev/ecommerce-backend)**     | 4 Spring Boot services + gateway, Eureka, Kafka events, Redis rate limiting                                                               | `Spring Cloud` `Kafka` `PostgreSQL` `Prometheus`              |
 
 <div align="center">
   <sub>more experiments on <a href="https://github.com/Ay0u8dev?tab=repositories">github.com/Ay0u8dev</a></sub>
@@ -67,7 +67,7 @@
 
 <sub>
 
-`"It works on my machine"` → *then we containerize the machine.*
+`"It works on my machine"` → _then we containerize the machine._
 
 <sub>built with too many YAML files · <a href="#top">back to top ↑</a></sub>
 
