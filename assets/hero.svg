@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="ttl">
-  <title id="ttl">ayoub@eniad — devops · aiops · cloud</title>
+  <title id="ttl">ayoub@eniad — software · infra · ai</title>
 
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
@@ -52,31 +52,33 @@
   <text class="ln" x="34" y="100" font-size="16" style="animation-delay:.65s">
     <tspan class="cmd" font-weight="700">Ayoub Elebbar</tspan>
     <tspan class="dim">  —  </tspan>
-    <tspan class="hl">devops</tspan><tspan class="dim"> · </tspan>
-    <tspan class="hl">aiops</tspan><tspan class="dim"> · </tspan>
-    <tspan class="hl">cloud</tspan>
+    <tspan class="hl">software</tspan><tspan class="dim"> · </tspan>
+    <tspan class="hl">infra</tspan><tspan class="dim"> · </tspan>
+    <tspan class="hl">ai</tspan>
   </text>
 
   <text class="ln" x="34" y="136" font-size="15" style="animation-delay:1.15s">
-    <tspan class="p">$</tspan><tspan class="cmd"> cat ~/.focus</tspan>
+    <tspan class="p">$</tspan><tspan class="cmd"> cat ~/.philosophy</tspan>
   </text>
 
   <text class="ln" x="34" y="166" font-size="15" style="animation-delay:1.65s">
-    <tspan class="out">kubernetes</tspan><tspan class="dim"> · </tspan>
-    <tspan class="out">terraform</tspan><tspan class="dim"> · </tspan>
-    <tspan class="out">gitops</tspan><tspan class="dim"> · </tspan>
-    <tspan class="out">langgraph</tspan>
+    <tspan class="out">tinker</tspan><tspan class="warn"> → </tspan>
+    <tspan class="out">break</tspan><tspan class="warn"> → </tspan>
+    <tspan class="out">understand</tspan><tspan class="warn"> → </tspan>
+    <tspan class="out">automate</tspan><tspan class="warn"> → </tspan>
+    <tspan class="out">repeat</tspan>
   </text>
 
   <text class="ln" x="34" y="202" font-size="15" style="animation-delay:2.15s">
-    <tspan class="p">$</tspan><tspan class="cmd"> status --now</tspan>
+    <tspan class="p">$</tspan><tspan class="cmd"> ls ~/now</tspan>
   </text>
 
   <text class="ln" x="34" y="232" font-size="15" style="animation-delay:2.65s">
-    <tspan class="warn">●</tspan><tspan class="out"> open to PFE </tspan><tspan class="cmd">feb 2027</tspan>
-    <tspan class="dim">   |   </tspan>
-    <tspan class="out">berkane, ma</tspan>
+    <tspan class="out">homelab/</tspan><tspan class="dim">  </tspan>
+    <tspan class="out">agents/</tspan><tspan class="dim">  </tspan>
+    <tspan class="out">k8s/</tspan><tspan class="dim">  </tspan>
+    <tspan class="out">side-projects/</tspan>
   </text>
 
-  <rect class="cur" x="394" y="216" width="9" height="18" fill="#14B8A6"/>
+  <rect class="cur" x="364" y="216" width="9" height="18" fill="#14B8A6"/>
 </svg>
