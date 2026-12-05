@@ -16,7 +16,7 @@ I take systems apart, figure out why they break, and automate the parts that sho
 <img src="assets/divider.svg" width="900" />
 
 <div align="center">
-  <img src="assets/about.svg" alt="about ayoub — motd, interests, awards" width="900" />
+  <img src="assets/about.svg" alt="about ayoub — infra, devops/aiops, applied AI, software, awards" width="900" />
 </div>
 
 <img src="assets/divider.svg" width="900" />
@@ -45,15 +45,15 @@ I take systems apart, figure out why they break, and automate the parts that sho
 
 <img src="assets/divider.svg" width="900" />
 
-### `$ cat ~/projects/*/README | head -n 4`
+### `$ ls ~/projects`
 
-| | Project | What it does | Stack |
-| :-- | :--- | :--- | :--- |
-| 🎙️ | **Orange Max it** <sub>Orange Maroc · private</sub> | Darija/French voice assistant in the Max it super-app: WebSocket audio, VAD, streaming STT, LangGraph tool-calling — the LLM proposes, the backend authorizes | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
-| 🛡️ | **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: rotating signed QR, facial biometrics, geofencing — 7 microservices on AKS, delivered by GitOps | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
-| 🗂️ | **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)** | Internal portal for Entraide Nationale: public procurement, fleet and support — JWT + 4 business roles, scheduled deadline alerts | `Spring Boot` `React` `MySQL` `Docker` |
-| 🏠 | **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)** | Bare-metal Ubuntu server, ~10 containerized services behind TLS + Tailscale, supervised by an LLM agent on Slack | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale` |
-| 🛒 | **[ecommerce-backend](https://github.com/Ay0u8dev/ecommerce-backend)** | 4 Spring Boot services (users, products, orders, notifications) + gateway, Eureka, Kafka events, Redis rate limiting, circuit breakers | `Spring Cloud` `Kafka` `PostgreSQL` `Prometheus` |
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| 🎙️ **Orange Max it** <sub>Orange Maroc · private</sub> | Darija/French voice assistant in the Max it super-app — the LLM proposes, the backend authorizes | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
+| 🛡️ **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: signed rotating QR, face biometrics, geofencing — 7 microservices on AKS | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
+| 🗂️ **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)** | Internal portal for Entraide Nationale: procurement, fleet, support | `Spring Boot` `React` `MySQL` `Docker` |
+| 🏠 **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)** | Bare-metal Ubuntu server, ~10 services behind TLS + Tailscale, run by an LLM agent | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale` |
+| 🛒 **[ecommerce-backend](https://github.com/Ay0u8dev/ecommerce-backend)** | 4 Spring Boot services + gateway, Eureka, Kafka events, Redis rate limiting | `Spring Cloud` `Kafka` `PostgreSQL` `Prometheus` |
 
 <div align="center">
   <sub>more experiments on <a href="https://github.com/Ay0u8dev?tab=repositories">github.com/Ay0u8dev</a></sub>
