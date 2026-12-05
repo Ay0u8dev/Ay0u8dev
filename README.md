@@ -41,7 +41,7 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| 🎙️ **Max Voice Assistant** <sub>private</sub> | Multilingual voice assistant that turns speech into real actions directly inside a mobile app, with the LLM proposing and the backend authorizing | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
+| 🎙️ **Max the Voice Assistant** <sub>private</sub> | Multilingual voice assistant that turns speech into real actions directly inside a telecom mobile app, with a contract-first architecture | `FastAPI` `Spring Boot` `LangGraph` `Flutter` `Whisper` |
 | 🛡️ **[attendance_platform](https://github.com/Ay0u8dev/attendance_platform)** | Anti-fraud attendance: signed rotating QR, face biometrics, geofencing — 7 microservices on AKS | `Spring Boot` `FastAPI` `Angular` `AKS` `Terraform` `Argo CD` |
 | 🗂️ **[Portail-Logistique](https://github.com/Ay0u8dev/Portail-Logistique)** | Internal portal for Entraide Nationale: procurement, fleet, support | `Spring Boot` `React` `MySQL` `Docker` |
 | 🏠 **[Home-Lab](https://github.com/Ay0u8dev/Home-Lab)** | Bare-metal Ubuntu server, ~10 services behind TLS + Tailscale, run by an LLM agent | `Docker` `Nginx` `n8n` `Qdrant` `Tailscale` |
