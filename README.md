@@ -13,11 +13,9 @@
 
 <img src="assets/divider.svg" width="900" />
 
-### `$ cat ~/.about`
-
-Engineering student at ENIAD Berkane. I learn by building: a bare-metal homelab, a Kubernetes cluster, and too many side projects. I like systems that explain their failures, agents that can't act without authorization, and code with boring boundaries.
-
-<sub><b>awards</b> — OCI Foundations 2025 · ENIAD Pitch 1st · Codex Hackathon 3rd · Secora CTF 3rd</sub>
+<div align="center">
+  <img src="assets/about.svg" alt="about ayoub — engineering student, homelab, awards" width="900" />
+</div>
 
 <img src="assets/divider.svg" width="900" />
 
@@ -25,10 +23,6 @@ Engineering student at ENIAD Berkane. I learn by building: a bare-metal homelab,
 
 <div align="center">
   <img src="assets/stack.svg" alt="tech stack — infra, data, software, applied AI" width="900" />
-</div>
-
-<div align="center">
-  <sub>also: <code>Kustomize</code> · <code>Whisper</code> — no logo, still in production</sub>
 </div>
 
 <img src="assets/divider.svg" width="900" />

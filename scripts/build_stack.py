@@ -142,9 +142,6 @@ def build() -> str:
         f'<rect width="{W}" height="{H}" rx="14" fill="url(#g)"/>',
         f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="13.5" fill="none" stroke="url(#e)" stroke-opacity="0.40"/>',
         f'<text x="24" y="30" font-family=\'{FONT}\' font-size="11.5" letter-spacing="1.6" fill="{MUTED}">~/stack</text>',
-        f'<circle cx="104" cy="26" r="3.5" fill="{TEAL}"/>',
-        f'<text x="116" y="30" font-family=\'{FONT}\' font-size="11.5" fill="{TEAL}">{len(ICONS)} tools</text>',
-        f'<text x="{W - 24}" y="30" text-anchor="end" font-family=\'{FONT}\' font-size="11" fill="{MUTED}">normalised icons, one grid</text>',
         f'<line x1="24" y1="44" x2="{W - 24}" y2="44" stroke="#1F2937"/>',
     ]
 
