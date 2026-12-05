@@ -13,9 +13,9 @@
 
 <img src="assets/divider.svg" width="900" />
 
-<div align="center">
-  <img src="assets/about.svg" alt="about ayoub — engineering student, homelab, awards" width="900" />
-</div>
+### `$ cat ~/.about`
+
+I'm Ayoub, a final-year engineering student at ENIAD Berkane. I got into infrastructure by breaking my own homelab and having to fix it, and it stuck. Most of my time goes to DevOps and applied AI — Kubernetes, pipelines, dashboards, LLM agents that actually do something — plus the software that ties it together. I'm happiest learning something new, usually because a side project or an outage forced me to.
 
 <img src="assets/divider.svg" width="900" />
 
